@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>CSS Positioning</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .box {
+            padding: 10px;
+            margin: 15px;
+        }
+
+        .sticky {
+            position: sticky;
+            top: 0;
+            color: blue;
+            border: 2px solid blue;
+            background-color: #e6f0ff;
+        }
+
+        .relative {
+            position: relative;
+            color: darkgreen;
+            border: 2px solid darkgreen;
+            height: 100px;
+        }
+
+        .absolute {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            color: darkmagenta;
+            border: 2px solid darkmagenta;
+            background-color: #f7e6ff;
+        }
+
+        .fixed {
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+            color: coral;
+            border: 2px solid coral;
+            background-color: #fff0e6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Positioning in CSS</h1>
+
+    <div class="box sticky">
+        <p>🎄 Christmas offer here<br>In the store</p>
+    </div>
+
+    <div class="box relative">
+        <p>Store open 24×7</p>
+
+        <div class="absolute">
+            <p>Buy one get one free</p>
+        </div>
+    </div>
+
+    <div class="box fixed">
+        <p>Fixed message</p>
+    </div>
+
+    <p>Scroll the page to see how <b>sticky</b> and <b>fixed</b> work.</p>
+    <p style="height: 800px;"></p>
+
+</body>
+
+</html>
